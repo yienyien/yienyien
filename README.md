@@ -2,7 +2,7 @@
 
 Engineering leader, Paris. I build and run the platform behind consumer apps at scale.
 
-- **Now**: Engineering Manager, Platform at [WeWard](https://www.weward.fr), a walk-to-earn app with ~12M monthly users. Backend, mobile, infra, QA, security, AI tooling. Formerly CTO there.
+- **Now**: Head of Platform at [WeWard](https://www.weward.fr), a walk-to-earn app with ~12M monthly users. Backend, mobile, infra, QA, security, AI tooling. Formerly CTO there.
 - **Before**: founded and ran [Angus.ai](https://github.com/angus-ai) for 5 years (computer vision for robotics).
 - **Background**: PhD in computer science (Université Paris VI, 2009) — [thesis & papers](https://github.com/yienyien/research).
 
